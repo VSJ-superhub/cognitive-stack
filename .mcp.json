@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "cognitive_stack": {
+      "type": "stdio",
+      "command": "C:/Users/alway/AppData/Local/Programs/Python/Python311/python.exe",
+      "args": ["-m", "src.server"],
+      "cwd": "C:/Users/alway/Projects/cognitive-stack"
+    }
+  }
+}
